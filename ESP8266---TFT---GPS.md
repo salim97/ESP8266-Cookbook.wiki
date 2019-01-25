@@ -27,4 +27,4 @@ See also: https://easyeda.com/benabadji.mohammed.salim/ESP8266-TFT-ILI9341-ITDB0
 
 # Code source
 
-https://github.com/salim97/STM32-Cookbook/tree/master/TFT%20ILI9341%20ITBD02-2.2S
+https://github.com/salim97/ESP8266-Cookbook/tree/master/TFT%20ILI9341%20%2B%20GPS
